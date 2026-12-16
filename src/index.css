@@ -1,0 +1,55 @@
+:root {
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+
+  --text: #a6adbb;
+  --text-h: #f3f4f6;
+  --bg: #15181f;
+  --surface: #1d212a;
+  --border: #2d3441;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-h);
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}

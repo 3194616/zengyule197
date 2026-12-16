@@ -1,0 +1,86 @@
+.auth-page {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 32px 20px;
+    background: radial-gradient(ellipse at top, #20335a 0, var(--bg) 65%);
+}
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 36px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--surface);
+    box-shadow: 0 24px 64px #00000030;
+}
+.auth-brand {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #2563eb;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+.auth-card h1 { margin: 0 0 12px; font-size: 30px; }
+.auth-intro { margin-bottom: 28px; }
+.auth-notice { color: #86efac; margin-bottom: 20px; }
+.auth-error { color: #fca5a5; overflow-wrap: anywhere; }
+.auth-card .login-form { max-width: none; }
+.auth-card .login-form input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text-h);
+}
+.auth-primary {
+    padding: 12px 18px;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+.auth-card > .auth-primary { margin-top: 20px; }
+.auth-primary:hover:not(:disabled) { background: #1d4ed8; }
+.auth-primary:disabled, .account-bar button:disabled { opacity: 0.6; cursor: wait; }
+.account-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+.account-bar strong { color: var(--text-h); overflow-wrap: anywhere; }
+.account-bar button {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text-h);
+    cursor: pointer;
+}
+.app-header > .auth-error { margin-bottom: 16px; }
+.auth-link {
+    margin: 12px 0;
+    padding: 4px 0;
+    background: transparent;
+    border: 0;
+    color: var(--text-h);
+    cursor: pointer;
+    text-decoration: underline;
+}
+.auth-actions { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.recovery-settings { margin-bottom: 16px; }
+.recovery-code { display: inline-block; user-select: all; overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+    .auth-card { padding: 28px 20px; }
+}
